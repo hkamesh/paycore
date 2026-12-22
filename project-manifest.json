@@ -1,0 +1,10 @@
+{
+  "project": "PayCore",
+  "version": "0.2.0-SNAPSHOT",
+  "stage": "Backend implementation pass",
+  "java": 21,
+  "spring_boot": "3.5.7",
+  "database": "PostgreSQL 17",
+  "status": "Backend source and integration tests included; local Maven/Docker execution pending CI verification",
+  "backend_scope": "authentication-wallet-transfer-ledger-idempotency-admin"
+}
